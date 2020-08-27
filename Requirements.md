@@ -1,8 +1,7 @@
 # Requirements
 
 1) Providing many types of poll like chart and tracking poll. 
-2) Be able to insert some link and picture for easier understanding.
-3) The poll must have many choice for answerer convenience like checkbox or toolbox.
-4) When editing poll, the poll need to have a specific date.
-5) The user responses can be edited.
-6) Be able to share the poll in many different way.
+2) The amount of responses and items of survey are limited.
+3) The poll must have many choice for the users convenience like checkbox or toolbox.
+4) The poll need to have a specific time range.
+5) The user responses can be edited before closing date and can be viewed after the closing date.
