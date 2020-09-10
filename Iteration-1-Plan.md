@@ -7,8 +7,8 @@
 4) Both questions and choices in poll must be saved to a database.
 5) A page must be displayed including a list of poll questions.
 
-## Tasks (To be edited)
-**Task Board: ** [[Project Board for Iteration 1]]
+## Tasks
+**Task Board: ** [Project Board for Iteration 1](https://github.com/LevNut/ku-polls/projects/2)
 1) Create a task board for this iteration and the enter tasks.
 2) Create a polls application with **Question** and **Choice** model class.
 3) Design the UI and navigation:
