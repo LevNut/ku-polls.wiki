@@ -28,7 +28,7 @@ To externalise configuration date.
       * Use either the python-decouple or django-environ package. They are described on the class github.io site under “Externalize Configuration”.
 
 ## Task
-   * All tasks will be written in Project Board of [Iteration2].
+   * All tasks will be written in Project Board of [Iteration2](https://github.com/LevNut/ku-polls/projects/3).
 
 ## Evaluation Criteria
 1) A poll needed to have an ending date.
