@@ -31,8 +31,10 @@ To externalise configuration date.
    * All tasks will be written in Project Board of [Iteration2].
 
 ## Evaluation Criteria
-1)
-2)
-3)
-4)
+1) A poll needed to have an ending date.
+2) Application passes all unit test.
+3) Index page shows all publication poll question (sorted to the new question)
+4) All of the completed code needed to push to Github on `iteration2` branch and merged into `master`.
 
+## Retrospective and TA Suggestions
+   * To be added
