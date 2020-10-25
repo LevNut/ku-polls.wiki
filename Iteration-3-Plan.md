@@ -18,7 +18,7 @@ Add user authentication and restrict each user to 1 vote per poll. For this iter
 
 ## Requirements
 
-* Task Board for Iteration 3: []
+* Task Board for Iteration 3: [Iteration 3 task board](https://github.com/LevNut/ku-polls/projects/4)
 * Create a `polls/tests` directory with an `__init__.py` file.
 * Classified test file into separated categories.
 * Delete the original `tests.py` file
